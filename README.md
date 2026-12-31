@@ -1,23 +1,20 @@
-👋 Hi, I'm Sohail!
+# **👋 Hi, I'm Sohail!**
 
-🎨 Graphic Designer | 🐞 QA Tester | 🌐 Web Designer
+## **🎨 Graphic Designer | 🐞 QA Tester | 🌐 Web Designer**
 
 I’m passionate about creativity, technology, and building better digital experiences. I enjoy designing visually appealing graphics, testing websites and applications, and creating clean, user-friendly web pages.
 
 I believe in continuous learning, improving my skills, and turning ideas into practical projects.
 
-🚀 About Me
+---
 
-🎨 Graphic Design: Creating creative and professional designs using Canva and Adobe Photoshop.
+## **🚀 About Me**
 
-🐞 Quality Assurance: Testing websites and applications, identifying bugs, and documenting issues with clear reports.
-
-🌐 Web Design: Creating clean, modern, responsive, and user-friendly website layouts.
-
-🔍 Problem Solving: Exploring issues, checking functionality, and helping improve user experience.
-
-📚 Learning & Growth: Continuously developing my skills through hands-on practice and real-world projects.
-
+- 🎨 **Graphic Design:** Creating creative and professional designs using Canva and Adobe Photoshop.
+- 🐞 **Quality Assurance:** Testing websites and applications, identifying bugs, and documenting issues with clear reports.
+- 🌐 **Web Design:** Creating clean, modern, responsive, and user-friendly website layouts.
+- 🔍 **Problem Solving:** Exploring issues, checking functionality, and helping improve user experience.
+- 📚 **Learning & Growth:** Continuously developing my skills through hands-on practice and real-world projects.
 ---
 
 ## Tech Stack
