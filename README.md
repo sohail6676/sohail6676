@@ -1,29 +1,22 @@
-<div align="left">
+👋 Hi, I'm Sohail!
 
-# Hello Everyone , I'm Sohail 👋
+🎨 Graphic Designer | 🐞 QA Tester | 🌐 Web Designer
 
-**Graphic Designer | QA Tester | Web Designer**
+I’m passionate about creativity, technology, and building better digital experiences. I enjoy designing visually appealing graphics, testing websites and applications, and creating clean, user-friendly web pages.
 
-<a href="https://github.com/sohail6676"><img src="https://img.shields.io/badge/GitHub-6C63FF?style=flat-square&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/your-linkedin"><img src="https://img.shields.io/badge/LinkedIn-6C63FF?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:your-email@gmail.com"><img src="https://img.shields.io/badge/Email-6C63FF?style=flat-square&logo=gmail&logoColor=white" /></a>
-<a href="https://your-website.com"><img src="https://img.shields.io/badge/Website-6C63FF?style=flat-square&logo=safari&logoColor=white" /></a>
+I believe in continuous learning, improving my skills, and turning ideas into practical projects.
 
-</div>
+🚀 About Me
 
----
+🎨 Graphic Design: Creating creative and professional designs using Canva and Adobe Photoshop.
 
-## About Me
+🐞 Quality Assurance: Testing websites and applications, identifying bugs, and documenting issues with clear reports.
 
-I am a creative and motivated individual with a passion for graphic design, quality assurance, and web development. I enjoy learning new technologies, improving my skills, and creating projects that are both visually appealing and user-friendly.
+🌐 Web Design: Creating clean, modern, responsive, and user-friendly website layouts.
 
-- 🎨 **Graphic Designer:** Creating professional and eye-catching designs using Canva and Adobe Photoshop.
-- 🐞 **QA Tester:** Testing websites and applications, identifying bugs, and reporting issues to improve quality.
-- 🌐 **Web Designer:** Designing clean, modern, and user-friendly web pages.
-- 💻 **Technology Enthusiast:** Exploring new tools, technologies, and practical projects.
-- 📚 **Continuous Learner:** Always improving my skills through practice and new challenges.
+🔍 Problem Solving: Exploring issues, checking functionality, and helping improve user experience.
 
-I am passionate about creativity, problem-solving, and delivering quality work. I look forward to connecting with professionals and gaining new opportunities to grow.
+📚 Learning & Growth: Continuously developing my skills through hands-on practice and real-world projects.
 
 ---
 
