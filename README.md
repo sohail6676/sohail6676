@@ -77,17 +77,16 @@ I believe in continuous learning, improving my skills, and turning ideas into pr
 
 ---
 
-## What I Work On
+## **🛠️ What I Work On**
 
-| Area | Details |
-|------|---------|
-| **Graphic Designing** | Social media posts, banners, logos, posters · Canva, Photoshop, Illustrator |
-| **Web Designing** | Responsive layouts, clean UI, WordPress & Elementor, HTML / CSS / JavaScript |
-| **Frontend** | React, Tailwind CSS, Bootstrap, user-friendly web pages |
-| **Quality Assurance** | Manual & automation testing · Playwright, Selenium, Postman, bug reporting in Jira |
-| **AI Tools** | Gemini, ChatGPT, Claude for research, content, design ideas and productivity |
-| **Productivity** | Google Workspace (Docs, Sheets, Drive) and Microsoft Word, Excel, PowerPoint |
-
+| **Area** | **Skills & Tools** |
+|---|---|
+| **🎨 Graphic Designing** | Social media posts, banners, logos, and posters · Canva, Adobe Photoshop |
+| **🌐 Web Designing** | Responsive layouts, clean UI, WordPress, Elementor, HTML, CSS, and JavaScript |
+| **💻 Frontend Development** | React, Tailwind CSS, Bootstrap, and user-friendly web interfaces |
+| **🐞 Quality Assurance** | Manual Testing, Automation Testing, Playwright, Selenium, Postman, and Jira Bug Reporting |
+| **🤖 AI Tools** | ChatGPT, Gemini, and Claude for research, content creation, design ideas, and productivity |
+| **📊 Productivity Tools** | Google Docs, Sheets, Drive, Microsoft Word, Excel, and PowerPoint |
 ---
 
 ## GitHub Activity
